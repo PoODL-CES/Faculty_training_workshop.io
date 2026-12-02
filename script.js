@@ -150,9 +150,9 @@ const workshopSchedule = {
       "Diversity and Distribution — core concepts, methods and case studies.",
       "Kartik Shanker"],
     ["11:30 am–12:00 noon", "Tea Break"],
-    ["12:00 noon–1:00 pm", "Industrial Session",
-      "Industrial session by KARKINOS.",
-      "KARKINOS"],
+    ["12:00 noon–1:00 pm", "Lecture",
+      "(Tentative title) Establishing a model organism in India.",
+      "Sridhar Sivasubbu"],
     ["1:00–2:00 pm", "Lunch Break"],
     ["2:00–4:00 pm", "Hands-on / Paper Discussion",
       "Applied exercises and open discussion on Diversity and Distribution; recap and follow-up Q&A.",
@@ -253,7 +253,7 @@ const workshopSchedule = {
       "Maria Thaker"],
     ["4:00–4:30 pm", "High Tea"],
     ["4:30–6:00 pm", "Lecture",
-      "Evolutionary Developmental Biology.",
+      "Evolutionary developmental biology.",
       "L. S. Shashidhara"],
     ["6:00–7:30 pm", "Nocturnal Walk",
       "An evening nature walk on campus to look for frogs, lorises, insects, bats and more."],
@@ -309,6 +309,7 @@ const workshopSchedule = {
     ["7:30 pm onwards", "Dinner"]
   ]
 };
+
 
   const calendarDays = document.getElementById("calendarDays");
   const scheduleDialog = document.querySelector(".schedule-dialog");
