@@ -64,19 +64,21 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 
+
 // December 2026 workshop calendar and updated daily schedules
+
 const workshopSchedule = {
   7: [
     ["9:00–10:00 am", "Breakfast"],
     ["10:00–11:15 am", "Introductions",
-      "Brief description of the purpose of the workshop, introduction to the workshop experts, and faculty introductions.",
+      "Brief description of the purpose of the workshop; introduction to the workshop expert; faculty introductions.",
       "Anubhab Khan · Kavita Isvaran · Kartik Shanker"],
     ["11:15–11:45 am", "Tea Break"],
     ["11:45 am–12:30 pm", "Lecture",
       "Population Genetics — introductory concepts and framing for the workshop.",
       "Uma Ramakrishnan"],
     ["12:30–1:00 pm", "Discussion",
-      "Discussion of key tools in Population Genetics.",
+      "Discussion of key tools of Population Genetics.",
       "Uma Ramakrishnan"],
     ["1:00–2:00 pm", "Lunch Break"],
     ["2:00–4:00 pm", "Hands-on",
@@ -87,7 +89,7 @@ const workshopSchedule = {
       "Open discussion with participants; the module will provide hands-on training.",
       "Uma Ramakrishnan"],
     ["6:00–7:30 pm", "Nocturnal Walk",
-      "An evening nature walk on campus to look for frogs, lorises, insects, bats and more."],
+      "An evening nature walk on campus for frogs, lorises, insects, bats and more."],
     ["7:30 pm onwards", "Dinner"]
   ],
 
@@ -96,7 +98,7 @@ const workshopSchedule = {
       "Bird watching on campus."],
     ["9:00–10:00 am", "Breakfast"],
     ["10:00–11:30 am", "Lecture",
-      "Curriculum for Wildlife Studies.",
+      "Curriculum for wildlife studies.",
       "Jayashree Ratnam"],
     ["11:30 am–12:00 noon", "Tea Break"],
     ["12:00 noon–1:00 pm", "Interactive Discussion",
@@ -114,7 +116,7 @@ const workshopSchedule = {
       "Developing biological collections: museums; visiting CES labs.",
       "Thresiamma Varghese · All CES Faculty"],
     ["6:00–7:30 pm", "Nocturnal Walk",
-      "An evening nature walk on campus to look for frogs, lorises, insects, bats and more."],
+      "An evening nature walk on campus for frogs, lorises, insects, bats and more."],
     ["7:30 pm onwards", "Dinner"]
   ],
 
@@ -126,19 +128,21 @@ const workshopSchedule = {
       "Quantitative Genetics — core concepts, methods and case studies.",
       "Gaurav Baruah"],
     ["11:00–11:30 am", "Tea Break"],
-    ["11:30 am–1:00 pm", "Hands-on / Discussion",
-      "Applied exercises and open discussion on Quantitative Genetics.",
+    ["11:30 am–1:00 pm", "Lecture / Discussion",
+      "Response to selection: Genetic variation, heritability and evolutionary responses; questions and discussion.",
       "Gaurav Baruah"],
     ["1:00–2:00 pm", "Lunch Break"],
-    ["2:00–4:00 pm", "Hands-on and Paper Discussion",
-      "Continuation of the applied exercises on Quantitative Genetics.",
+    ["2:00–4:30 pm", "Lecture / Hands-on / Synthesis",
+      "From genes to population dynamics; from genes to population stability and resilience under environmental warming; integrating quantitative genetics, evolution and ecological dynamics.",
       "Gaurav Baruah"],
-    ["4:00–4:30 pm", "High Tea"],
-    ["4:00–6:00 pm", "Open Q&A / Wrap-up",
-      "Recap of the discussion and follow-up Q&A.",
-      "Gaurav Baruah"],
+    ["4:30–5:00 pm", "High Tea"],
+    ["5:00–5:30 pm", "Industrial Session",
+      "Industrial session by ThermoFisher Scientific.",
+      "ThermoFisher Scientific"],
+    ["5:30–6:00 pm", "Lab Visits",
+      "CES lab visits."],
     ["6:00–7:30 pm", "Nocturnal Walk",
-      "An evening nature walk on campus to look for frogs, lorises, insects, bats and more."],
+      "An evening nature walk on campus for frogs, lorises, insects, bats and more."],
     ["7:30 pm onwards", "Dinner"]
   ],
 
@@ -155,7 +159,7 @@ const workshopSchedule = {
       "Sridhar Sivasubbu"],
     ["1:00–2:00 pm", "Lunch Break"],
     ["2:00–4:00 pm", "Hands-on / Paper Discussion",
-      "Applied exercises and open discussion on Diversity and Distribution; recap and follow-up Q&A.",
+      "Applied exercises and open discussion on Diversity and Distribution; recap of the discussion and follow-up Q&A.",
       "Kartik Shanker"],
     ["4:00–4:30 pm", "High Tea"],
     ["4:30–6:30 pm", "Lab Visits",
@@ -184,7 +188,7 @@ const workshopSchedule = {
       "Closing discussion with Anubhab Khan.",
       "Anubhab Khan"],
     ["6:00–7:30 pm", "Nocturnal Walk",
-      "An evening nature walk on campus to look for frogs, lorises, insects, bats and more."],
+      "An evening nature walk on campus for frogs, lorises, insects, bats and more."],
     ["7:30 pm onwards", "Dinner"]
   ],
 
@@ -201,14 +205,14 @@ const workshopSchedule = {
       "Praveen Karanth"],
     ["1:00–2:00 pm", "Lunch Break"],
     ["2:00–4:00 pm", "Paper Discussion and Open Q&A / Wrap-up",
-      "Discussion of key papers on Phylogenetics and closing discussion.",
+      "Discussion of key paper(s) on Phylogenetics and closing discussion.",
       "Praveen Karanth"],
     ["4:00–4:30 pm", "High Tea"],
     ["4:30–6:30 pm", "Practical",
       "Hands-on Molecular Ecology.",
       "Praveen Karanth"],
     ["6:00–7:30 pm", "Nocturnal Walk",
-      "An evening nature walk on campus to look for frogs, lorises, insects, bats and more."],
+      "An evening nature walk on campus for frogs, lorises, insects, bats and more."],
     ["7:30 pm onwards", "Dinner"]
   ],
 
@@ -225,14 +229,16 @@ const workshopSchedule = {
       "Raghavendra Gadagkar"],
     ["1:00–2:00 pm", "Lunch Break"],
     ["2:00–4:00 pm", "Paper Discussion and Open Q&A / Wrap-up",
-      "Discussion of key papers on Social Evolution and closing discussion.",
+      "Discussion of key paper(s) on Social Evolution and closing discussion.",
       "Raghavendra Gadagkar"],
     ["4:00–4:30 pm", "High Tea"],
-    ["4:30–5:30 pm", "Industrial Session",
-      "Industrial sessions by Thermo Fisher Scientific and Qiagen.",
-      "Thermo Fisher Scientific · Qiagen"],
-    ["5:30–7:30 pm", "Nocturnal Walk",
-      "An evening nature walk on campus to look for frogs, lorises, insects, bats and more."],
+    ["4:30–5:00 pm", "Industrial Session",
+      "Industrial session by Qiagen.",
+      "Qiagen"],
+    ["5:00–6:00 pm", "Lab Visits",
+      "CES lab visits."],
+    ["6:00–7:30 pm", "Nocturnal Walk",
+      "An evening nature walk on campus for frogs, lorises, insects, bats and more."],
     ["7:30 pm onwards", "Dinner"]
   ],
 
@@ -256,7 +262,7 @@ const workshopSchedule = {
       "Evolutionary developmental biology.",
       "L. S. Shashidhara"],
     ["6:00–7:30 pm", "Nocturnal Walk",
-      "An evening nature walk on campus to look for frogs, lorises, insects, bats and more."],
+      "An evening nature walk on campus for frogs, lorises, insects, bats and more."],
     ["7:30 pm onwards", "Dinner"]
   ],
 
@@ -273,14 +279,14 @@ const workshopSchedule = {
       "Vishwesha Guttal"],
     ["1:00–2:00 pm", "Lunch Break"],
     ["2:00–4:00 pm", "Hands-on",
-      "Models and theory used in Theoretical Ecology, including Game Theory.",
+      "Models and theory used in Theoretical Ecology, such as Game Theory.",
       "Vishwesha Guttal"],
     ["4:00–4:30 pm", "High Tea"],
     ["4:30–6:00 pm", "Paper Discussion and Open Q&A / Wrap-up",
       "Closing discussion with Vishwesha Guttal.",
       "Vishwesha Guttal"],
     ["6:00–7:30 pm", "Nocturnal Walk",
-      "An evening nature walk on campus to look for frogs, lorises, insects, bats and more."],
+      "An evening nature walk on campus for frogs, lorises, insects, bats and more."],
     ["7:30 pm onwards", "Dinner"]
   ],
 
