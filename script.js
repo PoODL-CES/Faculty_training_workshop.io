@@ -65,6 +65,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 
+
 // December 2026 workshop calendar and updated daily schedules
 
 const workshopSchedule = {
@@ -155,7 +156,7 @@ const workshopSchedule = {
       "Kartik Shanker"],
     ["11:30 am–12:00 noon", "Tea Break"],
     ["12:00 noon–1:00 pm", "Lecture",
-      "(Tentative title) Establishing a model organism in India.",
+      "Zebrafish models for precision medicine.",
       "Sridhar Sivasubbu"],
     ["1:00–2:00 pm", "Lunch Break"],
     ["2:00–4:00 pm", "Hands-on / Paper Discussion",
@@ -260,7 +261,7 @@ const workshopSchedule = {
     ["4:00–4:30 pm", "High Tea"],
     ["4:30–6:00 pm", "Lecture",
       "Evolutionary developmental biology.",
-      "L. S. Shashidhara"],
+      "LS Shashidhara"],
     ["6:00–7:30 pm", "Nocturnal Walk",
       "An evening nature walk on campus for frogs, lorises, insects, bats and more."],
     ["7:30 pm onwards", "Dinner"]
@@ -279,7 +280,7 @@ const workshopSchedule = {
       "Vishwesha Guttal"],
     ["1:00–2:00 pm", "Lunch Break"],
     ["2:00–4:00 pm", "Hands-on",
-      "Models and theory used in Theoretical Ecology, such as Game Theory.",
+      "Models and theory used in theoretical ecology, such as Game Theory.",
       "Vishwesha Guttal"],
     ["4:00–4:30 pm", "High Tea"],
     ["4:30–6:00 pm", "Paper Discussion and Open Q&A / Wrap-up",
@@ -315,6 +316,7 @@ const workshopSchedule = {
     ["7:30 pm onwards", "Dinner"]
   ]
 };
+
 
 
   const calendarDays = document.getElementById("calendarDays");
